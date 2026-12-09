@@ -19,15 +19,20 @@ const entryPoints = [
 ];
 
 for (const ep of entryPoints) {
+  const outFile = path.join(distRoot, ep.out);
   await esbuild.build({
     entryPoints: [path.join(cliRoot, ep.in)],
-    outfile: path.join(distRoot, ep.out),
+    outfile: outFile,
     bundle: true,
     format: 'esm',
     platform: 'node',
     target: 'node20',
     sourcemap: false
   });
+  if (ep.out === 'bin.js') {
+    const lf = fs.readFileSync(outFile, 'utf8').replace(/\r\n/g, '\n');
+    fs.writeFileSync(outFile, lf, { encoding: 'utf8', mode: 0o755 });
+  }
 }
 
 function copyDirRequired(src, dest, label) {

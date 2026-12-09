@@ -7,7 +7,7 @@
   "homepage": "https://github.com/nduc99911/reprotape#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/nduc99911/reprotape.git"
+    "url": "git+https://github.com/nduc99911/reprotape.git"
   },
   "bugs": {
     "url": "https://github.com/nduc99911/reprotape/issues"
@@ -25,7 +25,7 @@
     "local-first"
   ],
   "bin": {
-    "reprotape": "./dist/bin.js"
+    "reprotape": "dist/bin.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
