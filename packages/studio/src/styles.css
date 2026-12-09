@@ -21,6 +21,26 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
   font-size: 13px;
   min-height: 100vh;
+  color-scheme: dark;
+}
+
+input[type='checkbox'],
+input[type='range'] {
+  accent-color: var(--accent);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 999px;
 }
 
 .studio-layout {
@@ -83,6 +103,8 @@ body {
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: background 120ms ease, border-color 120ms ease;
 }
 
@@ -130,7 +152,7 @@ body {
 .workspace {
   flex: 1;
   display: grid;
-  grid-template-columns: 1fr 410px;
+  grid-template-columns: 1fr 446px;
   min-height: 0;
 }
 
@@ -146,9 +168,8 @@ body {
 .theme-strip {
   display: flex;
   align-items: center;
-  gap: 8px;
-  overflow-x: auto;
-  padding-bottom: 2px;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .theme-pill {

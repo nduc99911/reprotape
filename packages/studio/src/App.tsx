@@ -63,11 +63,11 @@ function drawDemoSurface(canvas: HTMLCanvasElement, timeMs: number) {
   ctx.fillText('Pay $49.00', 724, 463);
 
   if (timeMs >= 3580) {
-    ctx.fillStyle = 'rgba(225, 29, 72, 0.94)';
-    ctx.fillRect(330, 515, 620, 48);
+    ctx.fillStyle = 'rgba(225, 29, 72, 0.96)';
+    ctx.fillRect(420, 512, 540, 48);
     ctx.fillStyle = '#fff';
     ctx.font = '600 14px ui-monospace, monospace';
-    ctx.fillText('POST /api/invoices -> 500 · TypeError: totalCents undefined', 350, 544);
+    ctx.fillText('POST /api/invoices -> 500 · totalCents undefined', 442, 541);
   }
 }
 

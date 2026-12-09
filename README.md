@@ -11,6 +11,13 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/nduc99911/reprotape/ci.yml?label=CI)](https://github.com/nduc99911/reprotape/actions)
 [![Node](https://img.shields.io/badge/Node-%3E%3D20-6366f1.svg)](https://nodejs.org)
 
+<br />
+<br />
+
+<img src="./assets/demo.gif" alt="ReproTape Studio — Live Auto-Zoom PR Demo and AI-ready BUG.md Inspector" width="900" />
+
+*Live recording of **ReproTape Studio**: Spring-Physics Auto-Zoom on click events + interactive timeline with red error spikes + instant secret-redacted `BUG.md` for Claude Code, Cursor, Antigravity, and Codex.*
+
 </div>
 
 ---
