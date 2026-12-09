@@ -6,9 +6,10 @@
 
 **100% Local-First · Dual-Pass Secret Redaction · Zero Watermarks · Windows / macOS / Linux**
 
+[![npm](https://img.shields.io/npm/v/reprotape?color=f43f5e&label=npm)](https://www.npmjs.com/package/reprotape)
+[![Release](https://img.shields.io/github/v/release/nduc99911/reprotape?color=6366f1)](https://github.com/nduc99911/reprotape/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-10b981.svg)](./LICENSE)
 [![Format: BUG.md v1](https://img.shields.io/badge/Format-BUG.md%20v1-f43f5e.svg)](./spec/BUG-MD-SPEC.md)
-[![CI](https://img.shields.io/github/actions/workflow/status/nduc99911/reprotape/ci.yml?label=CI)](https://github.com/nduc99911/reprotape/actions)
 [![Node](https://img.shields.io/badge/Node-%3E%3D20-6366f1.svg)](https://nodejs.org)
 
 <br />
