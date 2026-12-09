@@ -1,0 +1,19 @@
+{
+  "id": "cyber-amber",
+  "name": "Cyber Amber",
+  "author": "ReproTape",
+  "background": {
+    "type": "linear",
+    "angle": 135,
+    "stops": ["#1c1917", "#451a03", "#b45309"]
+  },
+  "padding": 52,
+  "borderRadius": 16,
+  "shadow": {
+    "blur": 52,
+    "offsetY": 24,
+    "color": "rgba(0, 0, 0, 0.6)"
+  },
+  "windowChrome": "macos",
+  "rippleColor": "rgba(251, 191, 36, 0.95)"
+}

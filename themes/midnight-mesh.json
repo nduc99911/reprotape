@@ -1,0 +1,19 @@
+{
+  "id": "midnight-mesh",
+  "name": "Midnight Mesh",
+  "author": "ReproTape",
+  "background": {
+    "type": "linear",
+    "angle": 135,
+    "stops": ["#0f172a", "#1e1b4b", "#312e81", "#0f172a"]
+  },
+  "padding": 52,
+  "borderRadius": 16,
+  "shadow": {
+    "blur": 56,
+    "offsetY": 24,
+    "color": "rgba(0, 0, 0, 0.55)"
+  },
+  "windowChrome": "macos",
+  "rippleColor": "rgba(244, 63, 94, 0.85)"
+}

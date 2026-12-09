@@ -1,0 +1,19 @@
+{
+  "id": "mac-paper",
+  "name": "Warm Paper",
+  "author": "ReproTape",
+  "background": {
+    "type": "linear",
+    "angle": 145,
+    "stops": ["#f5f5f4", "#e7e5e4", "#d6d3d1"]
+  },
+  "padding": 52,
+  "borderRadius": 16,
+  "shadow": {
+    "blur": 42,
+    "offsetY": 18,
+    "color": "rgba(28, 25, 23, 0.25)"
+  },
+  "windowChrome": "macos",
+  "rippleColor": "rgba(239, 68, 68, 0.85)"
+}

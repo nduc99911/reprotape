@@ -1,0 +1,19 @@
+{
+  "id": "linear-dark",
+  "name": "Linear Carbon",
+  "author": "ReproTape",
+  "background": {
+    "type": "linear",
+    "angle": 145,
+    "stops": ["#09090b", "#18181b", "#27272a"]
+  },
+  "padding": 48,
+  "borderRadius": 14,
+  "shadow": {
+    "blur": 64,
+    "offsetY": 28,
+    "color": "rgba(0, 0, 0, 0.7)"
+  },
+  "windowChrome": "minimal",
+  "rippleColor": "rgba(129, 140, 248, 0.9)"
+}

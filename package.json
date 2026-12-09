@@ -1,0 +1,22 @@
+{
+  "name": "reprotape-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Record a browser bug or demo once — get an AI-ready BUG.md and a smooth Auto-Zoom PR video.",
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "pnpm --filter @reprotape/core build && pnpm --filter @reprotape/extension build && pnpm --filter @reprotape/studio build && pnpm --filter reprotape build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "e2e": "node scripts/e2e-smoke.mjs",
+    "clean": "pnpm -r clean"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

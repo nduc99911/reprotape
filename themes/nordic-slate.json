@@ -1,0 +1,19 @@
+{
+  "id": "nordic-slate",
+  "name": "Nordic Slate",
+  "author": "ReproTape",
+  "background": {
+    "type": "linear",
+    "angle": 140,
+    "stops": ["#1e293b", "#334155", "#475569"]
+  },
+  "padding": 48,
+  "borderRadius": 14,
+  "shadow": {
+    "blur": 46,
+    "offsetY": 20,
+    "color": "rgba(15, 23, 42, 0.5)"
+  },
+  "windowChrome": "minimal",
+  "rippleColor": "rgba(56, 189, 248, 0.9)"
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.reprotape/
+*.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db
+packages/cli/dist/
+packages/cli/README.md
+packages/cli/LICENSE
+packages/core/dist/
+packages/studio/dist/
+packages/extension/dist/

@@ -1,0 +1,228 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 336px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+  background: #09090b;
+  color: #f4f4f5;
+  font-size: 13px;
+}
+
+.shell {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand h1 {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.badge {
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  background: #27272a;
+  color: #a1a1aa;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #71717a;
+}
+
+.dot.online {
+  background: #10b981;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.7);
+}
+
+.dot.offline {
+  background: #f59e0b;
+}
+
+.conn-label {
+  font-size: 11px;
+  color: #a1a1aa;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: transform 80ms ease, background 120ms ease;
+}
+
+.btn:active {
+  transform: scale(0.985);
+}
+
+.btn-primary {
+  background: #18181b;
+  color: #fafafa;
+  border-color: #3f3f46;
+}
+
+.btn-primary:hover {
+  background: #27272a;
+  border-color: #f43f5e;
+}
+
+.btn-primary kbd {
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 10px;
+  background: #09090b;
+  border: 1px solid #3f3f46;
+  padding: 2px 6px;
+  border-radius: 5px;
+  color: #a1a1aa;
+}
+
+.btn-record {
+  background: #e11d48;
+  color: #fff;
+  justify-content: center;
+}
+
+.btn-record:hover {
+  background: #f43f5e;
+}
+
+.btn-record.recording {
+  background: #fafafa;
+  color: #e11d48;
+  border-color: #e11d48;
+}
+
+.card {
+  background: #121215;
+  border: 1px solid #27272a;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #d4d4d8;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.sub {
+  font-size: 11px;
+  color: #a1a1aa;
+  margin-top: 3px;
+}
+
+.input-row {
+  display: grid;
+  grid-template-columns: 74px 1fr;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+input {
+  background: #09090b;
+  border: 1px solid #3f3f46;
+  border-radius: 7px;
+  color: #fafafa;
+  padding: 6px 8px;
+  font-size: 12px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #f43f5e;
+}
+
+.mt-8 {
+  margin-top: 8px;
+}
+
+.btn-small {
+  padding: 5px 8px;
+  font-size: 11px;
+  background: #f43f5e;
+  color: #fff;
+  border-radius: 7px;
+}
+
+.btn-secondary {
+  flex: 1;
+  justify-content: center;
+  padding: 7px 10px;
+  font-size: 12px;
+  background: #27272a;
+  color: #fafafa;
+}
+
+.btn-secondary:hover {
+  background: #3f3f46;
+}
+
+.btn-ghost {
+  padding: 7px 10px;
+  font-size: 12px;
+  background: transparent;
+  color: #a1a1aa;
+  border-color: #27272a;
+}
+
+.btn-ghost:hover {
+  color: #fafafa;
+  border-color: #52525b;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.footer {
+  font-size: 11px;
+  color: #71717a;
+  line-height: 1.4;
+}
+
+.footer code {
+  color: #a1a1aa;
+}

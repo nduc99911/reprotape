@@ -1,0 +1,19 @@
+{
+  "id": "emerald-glass",
+  "name": "Emerald Glass",
+  "author": "ReproTape",
+  "background": {
+    "type": "linear",
+    "angle": 135,
+    "stops": ["#022c22", "#065f46", "#0d9488"]
+  },
+  "padding": 52,
+  "borderRadius": 16,
+  "shadow": {
+    "blur": 50,
+    "offsetY": 22,
+    "color": "rgba(2, 44, 34, 0.55)"
+  },
+  "windowChrome": "macos",
+  "rippleColor": "rgba(52, 211, 153, 0.9)"
+}

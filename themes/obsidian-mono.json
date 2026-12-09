@@ -1,0 +1,19 @@
+{
+  "id": "obsidian-mono",
+  "name": "Obsidian Raw",
+  "author": "ReproTape",
+  "background": {
+    "type": "solid",
+    "angle": 0,
+    "stops": ["#050505"]
+  },
+  "padding": 28,
+  "borderRadius": 10,
+  "shadow": {
+    "blur": 32,
+    "offsetY": 12,
+    "color": "rgba(0, 0, 0, 0.8)"
+  },
+  "windowChrome": "none",
+  "rippleColor": "rgba(244, 63, 94, 0.9)"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@reprotape/extension",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Chrome/Edge MV3 Extension for ReproTape — X-Ray element snap, invisible telemetry, and tab reel capture.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@reprotape/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.287",
+    "esbuild": "^0.24.2",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

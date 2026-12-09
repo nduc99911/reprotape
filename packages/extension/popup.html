@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReproTape</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="header">
+      <div class="brand">
+        <span class="dot" id="status-dot"></span>
+        <h1>ReproTape</h1>
+        <span class="badge">v1.0</span>
+      </div>
+      <span class="conn-label" id="conn-label">Offline</span>
+    </header>
+
+    <section class="actions">
+      <button id="btn-snap" class="btn btn-primary">
+        <span>🎯 Quick Element Snap</span>
+        <kbd>Alt+Shift+B</kbd>
+      </button>
+      <button id="btn-reel" class="btn btn-record">
+        <span id="reel-label">● Start Tab Reel (30fps)</span>
+      </button>
+    </section>
+
+    <section class="card" id="site-card">
+      <div class="row">
+        <div>
+          <div class="label">Telemetry Ring Buffer</div>
+          <div class="sub" id="site-origin">Detecting active tab...</div>
+        </div>
+        <button id="btn-enable-site" class="btn btn-small hidden">Enable on site</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="label">Local Companion Pairing</div>
+      <div class="input-row">
+        <input id="input-port" type="number" min="1024" max="65535" value="4747" placeholder="Port" />
+        <input id="input-token" type="password" placeholder="Paste pairing token from CLI" />
+      </div>
+      <div class="row mt-8">
+        <button id="btn-save-pair" class="btn btn-secondary">Connect</button>
+        <button id="btn-open-studio" class="btn btn-ghost">Open Studio ↗</button>
+      </div>
+    </section>
+
+    <footer class="footer" id="feedback">
+      Privacy-first: passwords &amp; <code>data-reprotape-mask</code> are auto-blurred and redacted.
+    </footer>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
